@@ -1,12 +1,12 @@
 name = "Qwnks' Console Experience:Refreshed"
 author = "Qwnks"
-version = "4.1.0"
+version = "4.1.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "6215e6fa0d611ed79dc8124ebf656d82d0ea0f9ce5b5c0d7657ed07c72c0dbf3"
+hash = "b395225df3075af534a93880d6be8ecedc51dc87eb651d30f4af4915bd7e6c4e"
 
 [versions]
 fabric = "0.20.1"
