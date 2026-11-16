@@ -1,12 +1,12 @@
 name = "Qwnks' Console Experience (NeoForge)"
 author = "Qwnks"
-version = "4.1.0"
+version = "4.1.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "ca9d3cf40001857f2789cc8b3c03730cc5eb9b6a56749462fa0b136aa3e9268a"
+hash = "57b865cf978c91f1bc2438602df70948a5ae7c9a50f82ee5031e952aecdde0d3"
 
 [versions]
 minecraft = "1.21.11"
